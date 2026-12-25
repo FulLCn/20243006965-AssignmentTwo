@@ -1,8 +1,13 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme._20243006965AssignmentTwo" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+    <!--
+        Base theme: light Material 3 with the purple from the specification as the
+        primary colour. The activities draw a white background in their layouts, so
+        the app keeps the light look of the screenshots in Appendix B.
+    -->
+    <style name="Base.Theme._20243006965AssignmentTwo" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple</item>
     </style>
 
     <style name="Theme._20243006965AssignmentTwo" parent="Base.Theme._20243006965AssignmentTwo" />

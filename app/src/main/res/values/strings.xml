@@ -1,3 +1,37 @@
 <resources>
-    <string name="app_name">20243006965-AssignmentTwo</string>
+    <!-- Application name shown under the launcher icon. -->
+    <string name="app_name">Whack-a-Mole</string>
+
+    <!-- MainActivity -->
+    <string name="cd_banner">Whack-a-Mole banner</string>
+    <string name="btn_play_game">Play Game</string>
+    <string name="btn_leaderboard">Leaderboard</string>
+
+    <!-- Shared by GameActivity, PlayerActivity and LeaderboardActivity -->
+    <string name="cd_logo">Whack-a-Mole logo</string>
+
+    <!-- GameActivity -->
+    <string name="time_placeholder">Time: 0</string>
+    <string name="time_format">Time: %1$d</string>
+    <string name="score_placeholder">Score: 0</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="cd_mole_hole">Mole hole</string>
+
+    <!-- PlayerActivity -->
+    <string name="hint_player_name">Enter name</string>
+    <string name="label_avatar_colour">Avatar Colour</string>
+    <string name="avatar_grey">Grey</string>
+    <string name="avatar_blue">Blue</string>
+    <string name="avatar_orange">Orange</string>
+    <string name="avatar_green">Green</string>
+    <string name="avatar_purple">Purple</string>
+    <string name="avatar_pink">Pink</string>
+    <string name="btn_submit">Submit</string>
+    <string name="error_name_required">Please enter your name</string>
+    <string name="error_avatar_required">Please choose an avatar colour</string>
+
+    <!-- LeaderboardActivity -->
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="leaderboard_entry">%1$s scored:</string>
+    <string name="cd_avatar">Player avatar</string>
 </resources>
